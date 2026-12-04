@@ -92,7 +92,6 @@ h1 span { color: var(--accent); }
 }
 .frame img { display: block; width: 100%; height: auto; border-radius: 6px; outline: 1px solid #090e15; }
 figcaption { color: var(--muted); margin-top: 13px; }
-.resources { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 article {
   display: grid;
   grid-template-columns: auto 1fr;
@@ -110,12 +109,6 @@ article {
   --card-rim: #537d9c;
   --card-accent: #87d0ff;
   --card-hover: #b8e4ff;
-}
-#editor {
-  --card-tint: #2e304c;
-  --card-rim: #716e9c;
-  --card-accent: #c7bcff;
-  --card-hover: #e0d8ff;
 }
 article:target { border-color: var(--card-accent); }
 .glyph {
@@ -151,7 +144,4 @@ footer { border-top: 1px solid var(--line); padding-block: 20px; margin-top: 38p
   nav { gap: 14px; }
   .hero { grid-template-columns: 1fr; }
   h1 { font-size: clamp(2.55rem, 10vw, 5.1rem); }
-}
-@media (max-width: 520px) {
-  .resources { grid-template-columns: 1fr; }
 }

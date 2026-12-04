@@ -1,6 +1,6 @@
 # ThePlayerCity
 
-ThePlayerCity is a static landing page for GusToughSon.com. It shows a gameplay preview and points visitors to the game and the latest editor download. The editor download excludes server files.
+ThePlayerCity is a static landing page for GusToughSon.com. It shows a gameplay preview and points visitors to the game.
 
 ## Preview locally
 
@@ -23,4 +23,3 @@ The site works on a static host. Serve these three files from the same directory
 ## Links
 
 - [ThePlayerCity game](https://theplayercity.gustoughson.com/)
-- [Editor download](https://theplayercity.gustoughson.com/EditorDownload/)
